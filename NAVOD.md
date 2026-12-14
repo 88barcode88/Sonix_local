@@ -84,7 +84,7 @@ Standardní globální Soniox endpoint zpracovává data v **USA**. EU projekt p
 
 Pro práci v jiném programu nejprve umísti kurzor do jeho textového pole a pak použij globální zkratku. Před odesláním nebo uložením text vždy zkontroluj, zejména jména, čísla a AI úpravy.
 
-## Historie a tři zkratky ve verzi 0.3.2
+## Historie a tři zkratky (od verze 0.3.2)
 
 Dokončené přepisy se ve výchozím stavu ukládají do **Historie** pouze v tomto počítači. Historie obsahuje původní text a poslední AI úpravu, žádné audio ani API klíče. Textová historie není šifrovaná. Ukládání vypneš v Nastavení nebo v Historii; starší záznamy zůstanou, dokud je výslovně nesmažeš.
 
@@ -143,12 +143,12 @@ Ke každému vydání je v Releases přiložený `SHA256SUMS-win.txt` (Windows) 
 
 ```powershell
 # Windows (PowerShell)
-Get-FileHash ".\Local_Sonix-Portable-0.3.2-x64.exe" -Algorithm SHA256
+Get-FileHash ".\Local_Sonix-Portable-0.3.6-x64.exe" -Algorithm SHA256
 ```
 
 ```bash
 # macOS / Linux
-shasum -a 256 "Local_Sonix-0.3.2-arm64.dmg"
+shasum -a 256 "Local_Sonix-0.3.6-arm64.dmg"
 ```
 
 Hodnota musí sedět s příslušným řádkem v `SHA256SUMS-win.txt` (Windows) / `SHA256SUMS-mac.txt` (macOS).

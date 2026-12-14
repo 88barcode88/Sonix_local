@@ -84,7 +84,7 @@ See the [official Mistral guide](https://docs.mistral.ai/getting-started/quickst
 
 To dictate into another program, place the cursor in its text field before using the global hotkey. Review the result before sending or saving it, especially names, numbers and AI edits.
 
-## History And Three Hotkeys In Version 0.3.2
+## History And Three Hotkeys (Since Version 0.3.2)
 
 Completed transcripts are saved to **History** on this computer by default. History contains the original text and latest AI edit, with no audio or API keys. Text history is not encrypted. Disable saving in Settings or History; existing entries remain until explicitly deleted.
 
@@ -143,12 +143,12 @@ Each release includes a `SHA256SUMS-win.txt` (Windows) / `SHA256SUMS-mac.txt` (m
 
 ```powershell
 # Windows (PowerShell)
-Get-FileHash ".\Local_Sonix-Portable-0.3.2-x64.exe" -Algorithm SHA256
+Get-FileHash ".\Local_Sonix-Portable-0.3.6-x64.exe" -Algorithm SHA256
 ```
 
 ```bash
 # macOS / Linux
-shasum -a 256 "Local_Sonix-0.3.2-arm64.dmg"
+shasum -a 256 "Local_Sonix-0.3.6-arm64.dmg"
 ```
 
 The result must match the corresponding line in `SHA256SUMS-win.txt` (Windows) / `SHA256SUMS-mac.txt` (macOS).
